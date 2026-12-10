@@ -1,7 +1,7 @@
 {
   "name": "us-energy-consumption-by-source",
-  "title": "US Primary Energy Consumption by Source, 1635-2025",
-  "description": "US primary energy consumption by source (coal, natural gas, petroleum, nuclear, hydroelectric, geothermal, solar, wind, wood, biomass) in quadrillion Btu, from the US Energy Information Administration (EIA). EIA's historical estimates for selected years 1635-1945 (every 10 years to 1845, every 5 years from 1850) are joined, unchanged and not interpolated, with EIA's annual series for 1949-2025 from Monthly Energy Review Table 1.3 (wood from Table 10.1). Each row records the EIA table it comes from. There are no figures for 1946-1948.",
+  "title": "US Primary Energy Consumption by Source, 1635–2025",
+  "description": "US primary energy consumption by source in quadrillion Btu, from EIA. Historical estimates cover selected years in 1635–1945; annual figures cover 1949–2025. No interpolation or figures for 1946–1948.",
   "status": "structured",
   "licenses": [
     {

@@ -1,3 +1,7 @@
+US primary energy consumption by source in quadrillion Btu, from EIA. Historical estimates cover selected years in 1635–1945; annual figures cover 1949–2025. No interpolation or figures for 1946–1948.
+
+## Coverage and sources
+
 How much energy the United States has used each year, and from which sources, from colonial firewood in 1635 to 2025. Figures are primary energy consumption in quadrillion British thermal units (Btu), from the US Energy Information Administration (EIA). For scale, the US used 96.47 quadrillion Btu in 2025.
 
 EIA publishes two separate series, and this dataset joins them without filling the gap: its historical estimates for selected years from 1635 to 1945 (every 10 years to 1845, then every 5 years), and its annual figures from 1949 to 2025. There are no figures for 1946-1948, and no values are interpolated.
