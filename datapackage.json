@@ -1,7 +1,7 @@
 {
   "name": "us-energy-consumption-by-source",
-  "title": "US Primary Energy Consumption by Source, 1635–2025",
-  "description": "US primary energy consumption by source in quadrillion Btu, from EIA. Historical estimates cover selected years in 1635–1945; annual figures cover 1949–2025. No interpolation or figures for 1946–1948.",
+  "title": "US Energy Consumption by Source",
+  "description": "US coal use has fallen by more than 60% since its 2005 peak, and since 2023 renewables have supplied more energy than coal; fossil fuels still supply four-fifths of the total. Yearly US energy use by source since 1949, with estimates back to 1635, from the US Energy Information Administration.",
   "status": "structured",
   "licenses": [
     {
@@ -48,26 +48,94 @@
   "views": [
     {
       "name": "consumption-by-source-chart",
-      "title": "US primary energy consumption by source, 1635-2025 (quadrillion Btu)",
-      "resources": ["energy-consumption"],
+      "title": "US coal use has fallen by more than 60% since 2005, as natural gas took its place",
+      "description": "US primary energy consumption by source, quadrillion Btu a year, 1949–2025.",
+      "resources": [
+        "energy-consumption"
+      ],
       "specType": "vega-lite",
       "spec": {
         "width": "container",
         "height": 340,
         "transform": [
-          { "filter": { "field": "source", "oneOf": ["wood", "coal", "petroleum", "natural_gas", "nuclear"] } },
-          { "filter": "datum.quadrillion_btu !== null && datum.quadrillion_btu !== ''" }
+          {
+            "filter": {
+              "field": "source",
+              "oneOf": [
+                "coal",
+                "petroleum",
+                "natural_gas",
+                "nuclear",
+                "renewables_total"
+              ]
+            }
+          },
+          {
+            "filter": "datum.year >= 1949 && datum.quadrillion_btu !== null && datum.quadrillion_btu !== ''"
+          },
+          {
+            "calculate": "{'coal':'Coal','petroleum':'Oil','natural_gas':'Natural gas','nuclear':'Nuclear','renewables_total':'Renewables'}[datum.source]",
+            "as": "Source"
+          }
         ],
-        "mark": { "type": "line", "point": { "size": 12 } },
+        "mark": {
+          "type": "line"
+        },
         "encoding": {
-          "x": { "field": "year", "type": "quantitative", "axis": { "format": "d", "title": "Year" } },
-          "y": { "field": "quadrillion_btu", "type": "quantitative", "axis": { "title": "Quadrillion Btu" } },
-          "color": { "field": "source", "type": "nominal", "title": "Source", "sort": ["wood", "coal", "petroleum", "natural_gas", "nuclear"] },
+          "x": {
+            "field": "year",
+            "type": "quantitative",
+            "axis": {
+              "format": "d",
+              "title": null
+            },
+            "scale": {
+              "domain": [
+                1949,
+                2025
+              ],
+              "nice": false
+            }
+          },
+          "y": {
+            "field": "quadrillion_btu",
+            "type": "quantitative",
+            "axis": {
+              "title": "Quadrillion Btu"
+            }
+          },
+          "color": {
+            "field": "Source",
+            "type": "nominal",
+            "title": null,
+            "sort": [
+              "Oil",
+              "Natural gas",
+              "Coal",
+              "Nuclear",
+              "Renewables"
+            ],
+            "legend": {
+              "orient": "top-left"
+            }
+          },
           "tooltip": [
-            { "field": "year", "type": "quantitative", "format": "d" },
-            { "field": "source", "type": "nominal" },
-            { "field": "quadrillion_btu", "type": "quantitative", "format": ".3f" },
-            { "field": "source_table", "type": "nominal" }
+            {
+              "field": "year",
+              "type": "quantitative",
+              "format": "d",
+              "title": "Year"
+            },
+            {
+              "field": "Source",
+              "type": "nominal"
+            },
+            {
+              "field": "quadrillion_btu",
+              "type": "quantitative",
+              "format": ".1f",
+              "title": "Quadrillion Btu"
+            }
           ]
         }
       }

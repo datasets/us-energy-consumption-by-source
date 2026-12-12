@@ -1,4 +1,4 @@
-US primary energy consumption by source in quadrillion Btu, from EIA. Historical estimates cover selected years in 1635–1945; annual figures cover 1949–2025. No interpolation or figures for 1946–1948.
+US coal use has fallen by more than 60% since its 2005 peak, and since 2023 renewables have supplied more energy than coal; fossil fuels still supply four-fifths of the total. Yearly US energy use by source since 1949, with estimates back to 1635, from the US Energy Information Administration.
 
 ## Coverage and sources
 
