@@ -48,7 +48,7 @@
   "views": [
     {
       "name": "consumption-by-source-chart",
-      "title": "US coal use has fallen by more than 60% since 2005, as natural gas took its place",
+      "title": "US coal use has fallen by more than 60% since 2005, while natural gas use rose",
       "description": "US primary energy consumption by source, quadrillion Btu a year, 1949–2025.",
       "resources": [
         "energy-consumption"
