@@ -2,13 +2,13 @@ US coal use has fallen by more than 60% since its 2005 peak, and since 2023 rene
 
 ## Coverage and sources
 
-How much energy the United States has used each year, and from which sources, from colonial firewood in 1635 to 2025. Figures are primary energy consumption in quadrillion British thermal units (Btu), from the US Energy Information Administration (EIA). For scale, the US used 96.47 quadrillion Btu in 2025.
+How much energy the United States has used each year, and from which sources, from colonial firewood in 1635 to 2025. Figures are primary energy consumption in quadrillion British thermal units (Btu), from the US Energy Information Administration (EIA). For scale, the US used 96.87 quadrillion Btu in 2025.
 
 EIA publishes two separate series, and this dataset joins them without filling the gap: its historical estimates for selected years from 1635 to 1945 (every 10 years to 1845, then every 5 years), and its annual figures from 1949 to 2025. There are no figures for 1946-1948, and no values are interpolated.
 
 ## What stands out
 
-Measured by energy content, the US burned less coal in 2025 than in 1905. EIA puts 2025 coal consumption at 8.67 quadrillion Btu, below its estimate of 10.00 for 1905 and 38% of the 2005 peak of 22.80. In 2024 it fell to 7.91, the lowest in the annual series that starts in 1949; the last estimate lower than that is 6.84 for 1900. By weight the comparison flips: 2025's 452 million short tons (EIA MER Table 6.1) is more than 1905's, because today's coal is lower-grade and carries less energy per ton.
+Measured by energy content, the US burned less coal in 2025 than in 1905. EIA puts 2025 coal consumption at 8.65 quadrillion Btu, below its estimate of 10.00 for 1905 and 38% of the 2005 peak of 22.80. In 2024 it fell to 7.91, the lowest in the annual series that starts in 1949; the last estimate lower than that is 6.84 for 1900. By weight the comparison flips: 2025's 451 million short tons (EIA MER Table 6.1) is more than 1905's, because today's coal is lower-grade and carries less energy per ton.
 
 Coal had only taken over from wood in the 1880s: in EIA's estimates wood is ahead in 1880 (2.85 against 2.05 quadrillion Btu) and coal is ahead by 1885 (2.84 against 2.68). The table has no years in between, so the exact year of the crossover is not known.
 
@@ -39,10 +39,10 @@ Gaps and differences between the two series:
 ## Source and licence
 
 - EIA, Estimated Primary Energy Consumption in the United States, Selected Years, 1635-1945 (October 2026): https://www.eia.gov/energyexplained/us-energy-facts/estimated-consumption-1635-1945.php
-- EIA, Monthly Energy Review (October 2026), Table 1.3 Primary Energy Consumption by Source and Table 10.1 Renewable Energy Production and Consumption by Source: https://www.eia.gov/totalenergy/data/monthly/
+- EIA, Monthly Energy Review (December 2026), Table 1.3 Primary Energy Consumption by Source and Table 10.1 Renewable Energy Production and Consumption by Source: https://www.eia.gov/totalenergy/data/monthly/
 
 EIA's own sources for the historical estimates are Energy in the American Economy, 1850-1975 (Schurr and Netschert) and, for wood before 1850, the US Department of Agriculture's Fuel Wood Used in the United States 1630-1930 (1942).
 
-Licence: public domain (US-PD). EIA says: "U.S. government publications are in the public domain and are not subject to copyright protection." It asks users to acknowledge the source with the publication date (https://www.eia.gov/about/copyrights_reuse.php). Source: U.S. Energy Information Administration (October 2026).
+Licence: public domain (US-PD). EIA says: "U.S. government publications are in the public domain and are not subject to copyright protection." It asks users to acknowledge the source with the publication date (https://www.eia.gov/about/copyrights_reuse.php). Source: U.S. Energy Information Administration, Monthly Energy Review (December 2026) and Estimated Primary Energy Consumption in the United States, Selected Years, 1635-1945 (October 2026).
 
-This is a frozen snapshot taken on 2026-11-22. `scripts/build.mjs` rebuilds the CSV from the raw EIA files in `archive/`.
+This is a frozen snapshot taken on 2026-12-23, from the Monthly Energy Review released on 22 December 2026. `scripts/build.mjs` rebuilds the CSV from the raw EIA files in `archive/`.

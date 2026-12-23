@@ -16,15 +16,15 @@
       "path": "https://www.eia.gov/energyexplained/us-energy-facts/estimated-consumption-1635-1945.php"
     },
     {
-      "title": "EIA, Monthly Energy Review, Table 1.3 Primary Energy Consumption by Source (October 2026)",
+      "title": "EIA, Monthly Energy Review, Table 1.3 Primary Energy Consumption by Source (December 2026)",
       "path": "https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T01.03"
     },
     {
-      "title": "EIA, Monthly Energy Review, Table 10.1 Renewable Energy Production and Consumption by Source (October 2026), for wood from 1949",
+      "title": "EIA, Monthly Energy Review, Table 10.1 Renewable Energy Production and Consumption by Source (December 2026), for wood from 1949",
       "path": "https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T10.01"
     }
   ],
-  "upkeep": { "mode": "frozen", "snapshot": "2026-11-22" },
+  "upkeep": { "mode": "frozen", "snapshot": "2026-12-23" },
   "resources": [
     {
       "path": "data/energy-consumption.csv",
